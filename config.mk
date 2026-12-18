@@ -42,11 +42,6 @@ endif
 
 # Custom Overlays
 PRODUCT_PACKAGES += \
-    GlanceableHubConfigOverlay \
-    GlanceableHubSettingsConfigOverlay \
-    GlanceableHubSettingsConfigOverlay2022 \
-    GlanceableHubSysuiConfigOverlay \
-    PixelLauncherNoGestureHintOverlay
 
 # Fonts
 PRODUCT_PACKAGES += \
